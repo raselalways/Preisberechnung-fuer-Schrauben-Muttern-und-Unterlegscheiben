@@ -1,1 +1,1 @@
-# Preisberechnung-f-r-Schrauben-Muttern-und-Unterlegscheiben
+# Preisberechnung-fuer-Schrauben-Muttern-und-Unterlegscheiben
